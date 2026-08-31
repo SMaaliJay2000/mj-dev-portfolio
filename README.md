@@ -1,19 +1,19 @@
-# Malitha Jayawardhana — Personal Portfolio
+# Malitha Jayawardhana - Personal Portfolio
 
-A single-page personal portfolio built with React 19, Vite, and Tailwind CSS v4. It showcases an about section, career timeline, projects, and a working contact form (via EmailJS) — all content-driven from plain data files so it can be re-skinned without touching component code.
+A single-page personal portfolio built with React 19, Vite, and Tailwind CSS v4. It showcases an about section, career timeline, projects, and a working contact form (via EmailJS). All content-driven from plain data files so it can be re-skinned without touching component code.
 
 **Live sections:** Hero · About · Projects · Experience · Contact
 
-> The Testimonials section is currently disabled (commented out in `App.jsx`) — its data and component are still in place for when it's ready to go live.
+> The Testimonials section is currently disabled (commented out in `App.jsx`) - its data and component are still in place for when it's ready to go live.
 
 ## Tech Stack
 
-- **[React 19](https://react.dev/)** — UI library
-- **[Vite](https://vite.dev/)** (via [`rolldown-vite`](https://vite.dev/guide/rolldown)) — dev server & build tool
-- **[Tailwind CSS v4](https://tailwindcss.com/)** — styling, configured via the `@theme` directive (no `tailwind.config.js`)
-- **[lucide-react](https://lucide.dev/)** — icon set
-- **[@emailjs/browser](https://www.emailjs.com/)** — client-side contact form email delivery
-- **ESLint 9** (flat config) — linting
+- **[React 19](https://react.dev/)** - UI library
+- **[Vite](https://vite.dev/)** (via [`rolldown-vite`](https://vite.dev/guide/rolldown)) - dev server & build tool
+- **[Tailwind CSS v4](https://tailwindcss.com/)** - styling, configured via the `@theme` directive (no `tailwind.config.js`)
+- **[lucide-react](https://lucide.dev/)** - icon set
+- **[@emailjs/browser](https://www.emailjs.com/)** - client-side contact form email delivery
+- **ESLint 9** (flat config) - linting
 
 ## Getting Started
 
