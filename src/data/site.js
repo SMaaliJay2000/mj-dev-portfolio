@@ -8,7 +8,11 @@ export const profile = {
 };
 
 export const socialLinks = [
-  { icon: Github, href: "#", label: "GitHub" },
-  { icon: Linkedin, href: "#", label: "LinkedIn" },
+  { icon: Github, href: "https://github.com/SMaaliJay2000", label: "GitHub" },
+  {
+    icon: Linkedin,
+    href: "https://www.linkedin.com/in/maalitha-jayawardhana-289725358?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
+    label: "LinkedIn",
+  },
   // { icon: Twitter, href: "#", label: "Twitter" },
 ];
